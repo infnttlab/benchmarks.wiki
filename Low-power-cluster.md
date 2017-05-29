@@ -1,4 +1,4 @@
-Avoton1 (172.16.11.224)
+Gateway host: avoton1 (IP: 172.16.11.224)
 
 |Hostname|Hostname 10Gb/s|ISA|Microarchitecture(Platform)/litho|CPU|Freq(GHz)|Cores|Cache(MB)|Memory(GB)|Ubuntu|TDP|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
